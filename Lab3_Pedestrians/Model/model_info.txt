@@ -1,0 +1,5 @@
+Linear SVM model exported from pedestrian_svm.pkl
+Features: 7776
+Intercept: -0.017520612392612954
+Window: 80x200
+HOG: cell 8x8, block 2x2, bins 9
